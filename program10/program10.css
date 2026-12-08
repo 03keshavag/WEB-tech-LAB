@@ -1,6 +1,6 @@
  
 body { 
-    font-family: Arial; 
+    font-family: cursive; 
     background-color: #bab9b9; 
     padding: 20px; 
     display: flex;
@@ -39,4 +39,6 @@ button {
 p { 
     padding: 10px; 
     background-color: #eee; 
+    border-left: 2px solid orange;
+    border-right: 2px solid orange;
 }

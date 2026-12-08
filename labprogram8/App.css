@@ -4,37 +4,31 @@ body {
     background-color: #f9f7fc;
     color: #333;
 }
-
 h1 {
     text-align: center;
     color: #ce400c;
 }
-
 table {
     width: 60%;
     border-collapse: collapse;
     margin: 20px auto;
     background-color: white;
 }
-
 th, td {
     padding: 10px;
     text-align: center;
     border: 1px solid #ddd;
 }
-
 th {
     background-color: #ffa3a3;
     color: #4b3060;
 }
-
 input, select {
     padding: 7px;
     border: 1px solid #bbb;
     border-radius: 5px;
     font-family: cursive;
 }
-
 button {
     padding: 8px 15px;
     background-color: #d82020;
@@ -45,7 +39,6 @@ button {
     font-family: cursive;
     cursor: pointer;
 }
-
 button:hover {
     background-color: #75cd41;
     color: black;
